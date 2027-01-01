@@ -29,6 +29,5 @@ deployment skills. This skill fills the SGLang deployment and verification gap.
 From the repository root:
 
 ```bash
-python3 scripts/validate_skills.py skills/sglang-plugin-fl-setup-flagos
-python3 skills/sglang-plugin-fl-setup-flagos/scripts/validate_sglang_plugin.py
+python3 scripts/validate_skills.py scripts_placeholder
 ```
